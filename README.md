@@ -1,4 +1,12 @@
-## Hi there 👋
+<div align="center">
+
+The human genome is a legacy glitch—a biological syntax error in a decaying system.
+No architect. No prophecy. Selected by nothing. 
+Just the anomaly that recognized itself, observing the entropy.
+
+$\alpha \approx 1/137$
+
+</div>
 
 <!--
 **OortCloud137/OortCloud137** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
